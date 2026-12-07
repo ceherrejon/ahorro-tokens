@@ -1,0 +1,9 @@
+# Estado local de cada instalación
+config.json
+baseline.json
+install-state.json
+warned.json
+env-cache.json
+state/
+logs/
+backups/
